@@ -1,0 +1,9 @@
+{
+  "monthly_salary": 14000.0,
+  "work_days_per_month": 22,
+  "work_start": "08:45",
+  "work_end": "18:00",
+  "always_on_top": true,
+  "autostart": false,
+  "hide_salary": false
+}
